@@ -2,7 +2,9 @@
 
 **Your game. Your configuration. Your way.**
 
-![VICE Launcher](assets/VICE-wordmark.png)
+<p align="center">
+  <img src="assets/VICE-wordmark.png" width="400" alt="VICE Launcher">
+</p>
 
 ![Version](https://img.shields.io/badge/version-2.4.2-ff69b4)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-8257e5)
